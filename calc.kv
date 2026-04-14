@@ -1,0 +1,348 @@
+<MyRoot>:
+    calc_field: calc_field
+
+    orientation: 'vertical'
+    canvas.before:
+        Color:
+            rgba: (0.08, 0.09, 0.1, 1)
+        Rectangle:
+            size: self.size
+            pos: self.pos
+
+    Label:
+        id: calc_field
+        size_hint: (1, None)
+        height: 120
+        text: "0"  # Default text
+        font_size: 64
+        color: (1, 1, 1, 1)  # White text
+        bold: True
+        canvas.before:
+            Color:
+                rgba: (0, 0, 0, 1)  # Black background
+            RoundedRectangle:
+                pos: self.pos
+                size: self.size
+                radius:
+        padding: [15, 15]
+        halign: 'right'
+        valign: 'middle'
+        text_size: self.size
+
+    GridLayout:
+        rows: 4
+        columns: 4
+        padding: 12
+        spacing: 8
+        size_hint: (1, 0.7)
+
+        Button:
+            text: "1"
+            color: (1, 1, 1, 1)
+            font_size: 28
+            bold: True
+            background_normal: ''
+            background_color: (0.18, 0.19, 0.22, 1)
+            canvas.before:
+                Color:
+                    rgba: (0.25, 0.27, 0.32, 1) if self.state == 'down' else (0.18, 0.19, 0.22, 1)
+                RoundedRectangle:
+                    pos: self.pos
+                    size: self.size
+                    radius:
+            on_press: root.calc_symbol('1')
+
+        Button:
+            text: "2"
+            color: (1, 1, 1, 1)
+            font_size: 28
+            bold: True
+            background_normal: ''
+            background_color: (0.18, 0.19, 0.22, 1)
+            canvas.before:
+                Color:
+                    rgba: (0.25, 0.27, 0.32, 1) if self.state == 'down' else (0.18, 0.19, 0.22, 1)
+                RoundedRectangle:
+                    pos: self.pos
+                    size: self.size
+                    radius:
+            on_press: root.calc_symbol('2')
+
+        Button:
+            text: "3"
+            color: (1, 1, 1, 1)
+            font_size: 28
+            bold: True
+            background_normal: ''
+            background_color: (0.18, 0.19, 0.22, 1)
+            canvas.before:
+                Color:
+                    rgba: (0.25, 0.27, 0.32, 1) if self.state == 'down' else (0.18, 0.19, 0.22, 1)
+                RoundedRectangle:
+                    pos: self.pos
+                    size: self.size
+                    radius:
+            on_press: root.calc_symbol('3')
+
+        Button:
+            text: "+"
+            color: (1, 1, 1, 1)
+            font_size: 28
+            bold: True
+            background_normal: ''
+            background_color: (1, 0.55, 0.1, 1)
+            canvas.before:
+                Color:
+                    rgba: (1, 0.65, 0.2, 1) if self.state == 'down' else (1, 0.55, 0.1, 1)
+                RoundedRectangle:
+                    pos: self.pos
+                    size: self.size
+                    radius:
+            on_press: root.calc_symbol('+')
+
+        Button:
+            text: "4"
+            color: (1, 1, 1, 1)
+            font_size: 28
+            bold: True
+            background_normal: ''
+            background_color: (0.18, 0.19, 0.22, 1)
+            canvas.before:
+                Color:
+                    rgba: (0.25, 0.27, 0.32, 1) if self.state == 'down' else (0.18, 0.19, 0.22, 1)
+                RoundedRectangle:
+                    pos: self.pos
+                    size: self.size
+                    radius:
+            on_press: root.calc_symbol('4')
+
+        Button:
+            text: "5"
+            color: (1, 1, 1, 1)
+            font_size: 28
+            bold: True
+            background_normal: ''
+            background_color: (0.18, 0.19, 0.22, 1)
+            canvas.before:
+                Color:
+                    rgba: (0.25, 0.27, 0.32, 1) if self.state == 'down' else (0.18, 0.19, 0.22, 1)
+                RoundedRectangle:
+                    pos: self.pos
+                    size: self.size
+                    radius:
+            on_press: root.calc_symbol('5')
+
+        Button:
+            text: "6"
+            color: (1, 1, 1, 1)
+            font_size: 28
+            bold: True
+            background_normal: ''
+            background_color: (0.18, 0.19, 0.22, 1)
+            canvas.before:
+                Color:
+                    rgba: (0.25, 0.27, 0.32, 1) if self.state == 'down' else (0.18, 0.19, 0.22, 1)
+                RoundedRectangle:
+                    pos: self.pos
+                    size: self.size
+                    radius:
+            on_press: root.calc_symbol('6')
+
+        Button:
+            text: "-"
+            color: (1, 1, 1, 1)
+            font_size: 28
+            bold: True
+            background_normal: ''
+            background_color: (1, 0.55, 0.1, 1)
+            canvas.before:
+                Color:
+                    rgba: (1, 0.65, 0.2, 1) if self.state == 'down' else (1, 0.55, 0.1, 1)
+                RoundedRectangle:
+                    pos: self.pos
+                    size: self.size
+                    radius:
+            on_press: root.calc_symbol('-')
+
+        Button:
+            text: "7"
+            color: (1, 1, 1, 1)
+            font_size: 28
+            bold: True
+            background_normal: ''
+            background_color: (0.18, 0.19, 0.22, 1)
+            canvas.before:
+                Color:
+                    rgba: (0.25, 0.27, 0.32, 1) if self.state == 'down' else (0.18, 0.19, 0.22, 1)
+                RoundedRectangle:
+                    pos: self.pos
+                    size: self.size
+                    radius:
+            on_press: root.calc_symbol('7')
+
+        Button:
+            text: "8"
+            color: (1, 1, 1, 1)
+            font_size: 28
+            bold: True
+            background_normal: ''
+            background_color: (0.18, 0.19, 0.22, 1)
+            canvas.before:
+                Color:
+                    rgba: (0.25, 0.27, 0.32, 1) if self.state == 'down' else (0.18, 0.19, 0.22, 1)
+                RoundedRectangle:
+                    pos: self.pos
+                    size: self.size
+                    radius:
+            on_press: root.calc_symbol('8')
+
+        Button:
+            text: "9"
+            color: (1, 1, 1, 1)
+            font_size: 28
+            bold: True
+            background_normal: ''
+            background_color: (0.18, 0.19, 0.22, 1)
+            canvas.before:
+                Color:
+                    rgba: (0.25, 0.27, 0.32, 1) if self.state == 'down' else (0.18, 0.19, 0.22, 1)
+                RoundedRectangle:
+                    pos: self.pos
+                    size: self.size
+                    radius:
+            on_press: root.calc_symbol('9')
+
+        Button:
+            text: "/"
+            color: (1, 1, 1, 1)
+            font_size: 28
+            bold: True
+            background_normal: ''
+            background_color: (1, 0.55, 0.1, 1)
+            canvas.before:
+                Color:
+                    rgba: (1, 0.65, 0.2, 1) if self.state == 'down' else (1, 0.55, 0.1, 1)
+                RoundedRectangle:
+                    pos: self.pos
+                    size: self.size
+                    radius:
+            on_press: root.calc_symbol('/')
+
+        Button:
+            text: "0"
+            color: (1, 1, 1, 1)
+            font_size: 28
+            bold: True
+            background_normal: ''
+            background_color: (0.18, 0.19, 0.22, 1)
+            canvas.before:
+                Color:
+                    rgba: (0.25, 0.27, 0.32, 1) if self.state == 'down' else (0.18, 0.19, 0.22, 1)
+                RoundedRectangle:
+                    pos: self.pos
+                    size: self.size
+                    radius:
+            on_press: root.calc_symbol('0')
+
+        Button:
+            text: "("
+            color: (1, 1, 1, 1)
+            font_size: 28
+            bold: True
+            background_normal: ''
+            background_color: (0.18, 0.19, 0.22, 1)
+            canvas.before:
+                Color:
+                    rgba: (0.25, 0.27, 0.32, 1) if self.state == 'down' else (0.18, 0.19, 0.22, 1)
+                RoundedRectangle:
+                    pos: self.pos
+                    size: self.size
+                    radius:
+            on_press: root.calc_symbol('(')
+
+        Button:
+            text: ")"
+            color: (1, 1, 1, 1)
+            font_size: 28
+            bold: True
+            background_normal: ''
+            background_color: (0.18, 0.19, 0.22, 1)
+            canvas.before:
+                Color:
+                    rgba: (0.25, 0.27, 0.32, 1) if self.state == 'down' else (0.18, 0.19, 0.22, 1)
+                RoundedRectangle:
+                    pos: self.pos
+                    size: self.size
+                    radius:
+            on_press: root.calc_symbol(')')
+
+        Button:
+            text: "*"
+            color: (1, 1, 1, 1)
+            font_size: 28
+            bold: True
+            background_normal: ''
+            background_color: (1, 0.55, 0.1, 1)
+            canvas.before:
+                Color:
+                    rgba: (1, 0.65, 0.2, 1) if self.state == 'down' else (1, 0.55, 0.1, 1)
+                RoundedRectangle:
+                    pos: self.pos
+                    size: self.size
+                    radius:
+            on_press: root.calc_symbol('*')
+
+    BoxLayout:
+        orientation: 'horizontal'
+        padding: 12
+        spacing: 8
+        size_hint: (1, None)
+        height: 80
+
+        Button:
+            text: "."
+            color: (1, 1, 1, 1)
+            font_size: 26
+            bold: True
+            background_normal: ''
+            background_color: (0.18, 0.19, 0.22, 1)
+            canvas.before:
+                Color:
+                    rgba: (0.25, 0.27, 0.32, 1) if self.state == 'down' else (0.18, 0.19, 0.22, 1)
+                RoundedRectangle:
+                    pos: self.pos
+                    size: self.size
+                    radius:
+            on_press: root.calc_symbol('.')
+
+        Button:
+            text: "C"
+            color: (1, 1, 1, 1)
+            font_size: 26
+            bold: True
+            background_normal: ''
+            background_color: (0.8, 0.2, 0.2, 1)
+            canvas.before:
+                Color:
+                    rgba: (0.95, 0.3, 0.3, 1) if self.state == 'down' else (0.8, 0.2, 0.2, 1)
+                RoundedRectangle:
+                    pos: self.pos
+                    size: self.size
+                    radius:
+            on_press: root.clear()
+
+        Button:
+            text: "="
+            color: (1, 1, 1, 1)
+            font_size: 26
+            bold: True
+            background_normal: ''
+            background_color: (0.1, 0.6, 0.4, 1)
+            canvas.before:
+                Color:
+                    rgba: (0.2, 0.75, 0.5, 1) if self.state == 'down' else (0.1, 0.6, 0.4, 1)
+                RoundedRectangle:
+                    pos: self.pos
+                    size: self.size
+                    radius:
+            on_press: root.get_result()
